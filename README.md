@@ -100,7 +100,7 @@ Everything profiled for Argo CD is published on APIs.io rather than in this repo
 - [Argo CD SessionService API](https://apis.io/apis/argocd/argocd-sessionservice-api/) — The SessionService API from Argo CD — 2 operation(s) for sessionservice.
 - [Argo CD SettingsService API](https://apis.io/apis/argocd/argocd-settingsservice-api/) — The SettingsService API from Argo CD — 2 operation(s) for settingsservice.
 - [Argo CD VersionService API](https://apis.io/apis/argocd/argocd-versionservice-api/) — The VersionService API from Argo CD — 1 operation(s) for versionservice.
-- [Argo CD Notification Service API](https://apis.io/apis/argocd/argocd-notification-service-api/) — The Notification Service API from Argo CD — 3 operation(s) for notification service.
+- [Argo CD Notification Service API](https://apis.io/apis/argocd/argocd-notification-service-api/) — The Notification Service API from Argo CD, for notification service.
 
 ### Published properties
 
@@ -110,7 +110,44 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Argocd Agentic Access](https://apis.io/agentic-access/argocd/argocd-agentic-access/)
+- [Argo CD Agentic Access](https://apis.io/agentic-access/argocd/argocd-agentic-access/)
+
+#### JSON Schema (49)
+
+The data models the API reads and writes.
+
+- [accountAccount](https://apis.io/schemas/argocd/argocd-account-account/)
+- [accountAccountsList](https://apis.io/schemas/argocd/argocd-account-accounts-list/)
+- [accountCanIResponse](https://apis.io/schemas/argocd/argocd-account-can-iresponse/)
+- [accountCreateTokenRequest](https://apis.io/schemas/argocd/argocd-account-create-token-request/)
+- [accountCreateTokenResponse](https://apis.io/schemas/argocd/argocd-account-create-token-response/)
+- [accountUpdatePasswordRequest](https://apis.io/schemas/argocd/argocd-account-update-password-request/)
+- [ApplicationSyncRequest is a request to apply the config state to live state](https://apis.io/schemas/argocd/argocd-application-application-sync-request/)
+- [clusterClusterResponse](https://apis.io/schemas/argocd/argocd-cluster-cluster-response/)
+- [clusterSettings](https://apis.io/schemas/argocd/argocd-cluster-settings/)
+- [clusterSettingsPluginsResponse](https://apis.io/schemas/argocd/argocd-cluster-settings-plugins-response/)
+- [Response to a public key creation request](https://apis.io/schemas/argocd/argocd-gpgkey-gnu-pgpublic-key-create-response/)
+- [Generic (empty) response for GPG public key CRUD requests](https://apis.io/schemas/argocd/argocd-gpgkey-gnu-pgpublic-key-response/)
+- [notificationServiceList](https://apis.io/schemas/argocd/argocd-notification-service-list/)
+- [notificationTemplateList](https://apis.io/schemas/argocd/argocd-notification-template-list/)
+- [notificationTriggerList](https://apis.io/schemas/argocd/argocd-notification-trigger-list/)
+- [projectDetailedProjectsResponse](https://apis.io/schemas/argocd/argocd-project-detailed-projects-response/)
+- [projectProjectCreateRequest](https://apis.io/schemas/argocd/argocd-project-project-create-request/)
+- [projectProjectTokenCreateRequest](https://apis.io/schemas/argocd/argocd-project-project-token-create-request/)
+- [RepoCredsResponse is a response to most repository credentials requests](https://apis.io/schemas/argocd/argocd-repocreds-repo-creds-response/)
+- [repositoryManifestResponse](https://apis.io/schemas/argocd/argocd-repository-manifest-response/)
+- [A subset of the repository's named refs](https://apis.io/schemas/argocd/argocd-repository-refs/)
+- [RepoAppDetailsQuery contains query information for app details request](https://apis.io/schemas/argocd/argocd-repository-repo-app-details-query/)
+- [RepoAppDetailsResponse application details](https://apis.io/schemas/argocd/argocd-repository-repo-app-details-response/)
+- [RepoAppsResponse contains applications of specified repository](https://apis.io/schemas/argocd/argocd-repository-repo-apps-response/)
+- [runtimeStreamError](https://apis.io/schemas/argocd/argocd-runtime-stream-error/)
+- …and 24 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Argocd Context](https://apis.io/jsonld/argocd/argocd-context/)
 
 #### Collections (14)
 
@@ -131,36 +168,55 @@ Postman and Open Collection request collections.
 - [Consolidate Services AccountService SettingsService API](https://apis.io/collections/argocd/open-argocd-settingsservice-api/)
 - [Consolidate Services AccountService VersionService API](https://apis.io/collections/argocd/open-argocd-versionservice-api/)
 
-#### Governance rules (1)
+#### Overlays (13)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Argo CD Accountservice Api Phrasing Overlay](https://apis.io/overlays/argocd/argocd-accountservice-api-phrasing-overlay/)
+- [Argo CD Applicationservice Api Phrasing Overlay](https://apis.io/overlays/argocd/argocd-applicationservice-api-phrasing-overlay/)
+- [Argo CD Applicationsetservice Api Phrasing Overlay](https://apis.io/overlays/argocd/argocd-applicationsetservice-api-phrasing-overlay/)
+- [Argo CD Certificateservice Api Phrasing Overlay](https://apis.io/overlays/argocd/argocd-certificateservice-api-phrasing-overlay/)
+- [Argo CD Clusterservice Api Phrasing Overlay](https://apis.io/overlays/argocd/argocd-clusterservice-api-phrasing-overlay/)
+- [Argo CD Gpgkeyservice Api Phrasing Overlay](https://apis.io/overlays/argocd/argocd-gpgkeyservice-api-phrasing-overlay/)
+- [Argo CD Notification Service Api Phrasing Overlay](https://apis.io/overlays/argocd/argocd-notification-service-api-phrasing-overlay/)
+- [Argo CD Projectservice Api Phrasing Overlay](https://apis.io/overlays/argocd/argocd-projectservice-api-phrasing-overlay/)
+- [Argo CD Repocredsservice Api Phrasing Overlay](https://apis.io/overlays/argocd/argocd-repocredsservice-api-phrasing-overlay/)
+- [Argo CD Repositoryservice Api Phrasing Overlay](https://apis.io/overlays/argocd/argocd-repositoryservice-api-phrasing-overlay/)
+- [Argo CD Sessionservice Api Phrasing Overlay](https://apis.io/overlays/argocd/argocd-sessionservice-api-phrasing-overlay/)
+- [Argo CD Settingsservice Api Phrasing Overlay](https://apis.io/overlays/argocd/argocd-settingsservice-api-phrasing-overlay/)
+- [Argo CD Versionservice Api Phrasing Overlay](https://apis.io/overlays/argocd/argocd-versionservice-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
+- [Argo CD API Rules](https://apis.io/rules/argocd/argocd-rules/)
 - [Argo CD API Rules](https://apis.io/rules/argocd/argocd-spectral-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Argocd Authentication](https://apis.io/security/argocd/argocd-authentication/)
-- [Argocd Domain Security](https://apis.io/security/argocd/argocd-domain-security/)
+- [Argo CD Authentication](https://apis.io/security/argocd/argocd-authentication/)
+- [Argo CD Domain Security](https://apis.io/security/argocd/argocd-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Argocd Plans Pricing](https://apis.io/plans/argocd/argocd-plans-pricing/)
+- [Argo CD Plans Pricing](https://apis.io/plans/argocd/argocd-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Argocd Rate Limits](https://apis.io/rate-limits/argocd/argocd-rate-limits/)
+- [Argo CD Rate Limits](https://apis.io/rate-limits/argocd/argocd-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Argocd Finops](https://apis.io/finops/argocd/argocd-finops/)
+- [Argo CD Finops](https://apis.io/finops/argocd/argocd-finops/)
 
 ## Where to find this API
 
@@ -177,7 +233,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 36.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.6** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -188,7 +244,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 61.9 |
 | Access clarity | 5.3 |
 
-**Agent readiness 22.5** — agent-aware
+**Agent readiness 22.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -211,6 +267,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
