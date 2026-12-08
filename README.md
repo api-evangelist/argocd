@@ -100,7 +100,7 @@ Everything profiled for Argo CD is published on APIs.io rather than in this repo
 - [Argo CD SessionService API](https://apis.io/apis/argocd/argocd-sessionservice-api/) — The SessionService API from Argo CD — 2 operation(s) for sessionservice.
 - [Argo CD SettingsService API](https://apis.io/apis/argocd/argocd-settingsservice-api/) — The SettingsService API from Argo CD — 2 operation(s) for settingsservice.
 - [Argo CD VersionService API](https://apis.io/apis/argocd/argocd-versionservice-api/) — The VersionService API from Argo CD — 1 operation(s) for versionservice.
-- [Argo CD Notification Service API](https://apis.io/apis/argocd/argocd-notification-service-api/) — The Notification Service API from Argo CD, for notification service.
+- [Argo CD Notification Service API](https://apis.io/apis/argocd/argocd-notification-service-api/) — The Notification Service API from Argo CD — 3 operation(s) for notification service.
 
 ### Published properties
 
@@ -233,18 +233,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 36.6** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 39.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 48.2 |
-| Contract quality | 35.7 |
+| Contract quality | 38.9 |
 | Contract governance | 27.3 |
-| Operational transparency | 42.1 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 61.9 |
-| Access clarity | 5.3 |
+| Access clarity | 17.0 |
 
-**Agent readiness 22.3** — agent-aware
+**Agent readiness 22.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -269,6 +269,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
